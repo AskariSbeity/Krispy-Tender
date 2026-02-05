@@ -1,0 +1,190 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krispy Tender-Contact</title>
+    <link rel="icon" href="logo.png" type="images">
+    <link rel="stylesheet" href="style1.css">
+      <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body id="top">
+    <div id="wrapper">
+        <header>
+
+        </header>
+        <nav class="navbar">
+      <div class="nav-left">
+      <div class="menu-button" id="menuBtn">
+  <span class="menu-icon">☰</span>
+</div>
+
+      <a href="index.html" class="logo"><img src="k logo.png" alt="Krispy Tender Logo" height="60px" width="60px"></a>
+</div>
+  <div class="nav-right">
+      <div class="search-container">
+  <i class="fas fa-search search-icon" id="searchBtn"></i>
+  <input type="text" class="search-input" placeholder="Search food..." id="searchInput">
+</div>
+
+      <a href="menu.html" class="cart-icon">
+  <i class="fas fa-shopping-cart"></i>
+</a>
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html" target="_blank"><i class="fas fa-home mobile-icon"></i> Home</a></li>
+        <li><a href="menu.html" target="_blank"><i class="fas fa-utensils mobile-icon"></i> Menu</a></li>
+        <li><a href="specials.html" target="_blank"><i class="fas fa-tags mobile-icon"></i> Special Deals</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope mobile-icon"></i>Contact</a></li>
+        <li><a href="signup.html" class="order-btn" target="_blank"><i class="fas fa-user-plus mobile-icon"></i> Sign Up</a></li>
+      </ul>
+
+      
+    </nav>
+        <main>
+            <div id="header">
+                <h1>CRUNCH IT, LOVE IT, CRAVE IT!</h1>
+                <p>SAIDA - JUST FOLLOW THE SOUND OF CRUNCH!</p>
+            </div>
+
+            <section class="contact-info">
+                <div class="info-box">
+                    <h2>📞 Got a craving?</h2>
+                    <p>Give us a ring: <strong><a href="tel:70-834 814">70-834 814</strong></a></p>
+                </div>
+                <div class="info-box">
+                    <h2>✉️ Krispy Conversations</h2>
+                    <p>Drop us a line at <a href="mailto:support@krispytender.com">support@krispytender.com</a></p>
+                </div>
+                <div class="info-box">
+                    <h2>🕒 Crunch With Us</h2>
+                    <p>Every day from <strong>12 PM - 12 AM</strong></p>
+                </div>
+            </section>
+
+            <section class="krispy-promise">
+                <h2>🔥 The Krispy Promise 🔥</h2>
+                <div class="promise-grid">
+                    <div class="promise-item"
+                        data-desc="We use only the freshest ingredients to bring you the crispiest tenders!">✔️ Fresh
+                        Ingredients Only</div>
+                    <div class="promise-item"
+                        data-desc="Our kitchen follows strict hygiene rules to ensure cleanliness and safety.">✔️ Strict
+                        Hygiene Standards</div>
+                    <div class="promise-item" data-desc="All our food handlers wear gloves and hairnets for hygiene.">✔️
+                        Glove & Hairnet Policy</div>
+                    <div class="promise-item"
+                        data-desc="We store and cook food at the perfect temperatures to keep it safe.">✔️ Temperature
+                        Control</div>
+                    <div class="promise-item"
+                        data-desc="Dedicated preparation areas prevent cross-contamination of allergens.">✔️ No
+                        Cross-Contamination</div>
+                    <div class="promise-item"
+                        data-desc="Every tender is checked for perfection before being served to you.">✔️ Quality Checks
+                        Every Time</div>
+                    <div class="promise-item" data-desc="Your health and satisfaction are our top priorities.">✔️
+                        Healthy Cooking Practices</div>
+                    <div class="promise-item" data-desc="Enjoy every krispy bite with confidence at Krispy Tender">✔️
+                        Satisfaction Guaranteed </div>
+                </div>
+            </section>
+    </div>
+    <br><br>
+    </div>
+    </main>
+
+    <script>
+        function $(id) {
+          return document.getElementById(id);
+        }
+
+        window.addEventListener("load", function () {
+          window.addEventListener("scroll", function () {
+            var button = $("backToTop");
+            if (window.scrollY > 10) {
+              button.style.display = "block";
+            } else {
+              button.style.display = "none";
+            }
+          });
+        });
+</script>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuBtn.classList.toggle("active");
+
+  // Change icon between ☰ and ✕
+  const icon = menuBtn.querySelector(".menu-icon");
+  icon.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+</script>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>Krispy Tender</h2>
+                <p>Crafted For Your Taste!🍗🔥</p>
+            </div>
+
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Saida-HoussamEddine Al Hariri Road </p>
+                <p><i class="fas fa-phone"></i> +961 70-834 814 </p>
+                <a href="mailto: krispytender@gmail.com">
+                    <p><i class="fas fa-envelope"></i> support@krispytender.com</p>
+                </a>
+            </div>
+
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.tiktok.com%2F%40krispytender.lb%3F_t%3DZS-8uLWmnCpe1X%26_
+                r%3D1%26fbclid%3DPAZXh0bgNhZW0CMTEAAaYmT4acinmu6XuqZUEby4MfWM-tMjUrpkoEOuawaxxACqXXmf4PizHG17I_aem_jxL5rHQcJJ-
+                rwgzZQLZ9Uw&e=AT3JSwpB7X0b9Bg5IY-EpYdxipoHQIBeYCn-CHnwYfnsuiZ3EcWWNRxA4AvNP3yjxq7gcXC-vszcMhmc60xIR_1Lc2PRV9zRZZq9MQ"
+                    target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                    <p>TikTok</p>
+                </a>
+                <a href="https://www.instagram.com/krispytender.lb?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <p>Instagram</p>
+                </a>
+
+            </div>
+            <div class="footer-collab">
+                <h3>Collaborators</h3>
+                <a href="https://www.rimwater.com/" target="_blank"><img src="rim logo copy.png" alt="rim water"
+                        height="100" width="100"></a>
+                <a href="https://pepsilebanon.com/" target="_blank"><img src="pepsi logo.png" alt="pepsi" height="100"
+                        width="100"></a>
+            </div>
+
+            <div class="footer-newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>© 2025 Krispy Tender | All Rights Reserved | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <a href="#top" id="backToTop">↑Top</a>
+</body>
+
+</html>

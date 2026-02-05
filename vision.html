@@ -1,0 +1,153 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krispy Tender-Our Vision</title>
+    <link rel="icon" href="logo.png" type="images" >
+    <link rel="stylesheet" href="style1.css">
+      <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body id="top">
+    <header>
+   
+ 
+    </header>
+    <nav class="navbar">
+      <div class="nav-left">
+      <div class="menu-button" id="menuBtn">
+  <span class="menu-icon">☰</span>
+</div>
+
+      <a href="index.html" class="logo"><img src="k logo.png" alt="Krispy Tender Logo" height="60px" width="60px"></a>
+</div>
+  <div class="nav-right">
+      <div class="search-container">
+  <i class="fas fa-search search-icon" id="searchBtn"></i>
+  <input type="text" class="search-input" placeholder="Search food..." id="searchInput">
+</div>
+
+      <a href="menu.html" class="cart-icon">
+  <i class="fas fa-shopping-cart"></i>
+</a>
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html" target="_blank"><i class="fas fa-home mobile-icon"></i> Home</a></li>
+        <li><a href="menu.html" target="_blank"><i class="fas fa-utensils mobile-icon"></i> Menu</a></li>
+        <li><a href="specials.html" target="_blank"><i class="fas fa-tags mobile-icon"></i> Special Deals</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope mobile-icon"></i>Contact</a></li>
+        <li><a href="signup.html" class="order-btn" target="_blank"><i class="fas fa-user-plus mobile-icon"></i> Sign Up</a></li>
+      </ul>
+
+      
+    </nav>
+    <main>
+        <section class="vision-section">
+            <div class="video-container">
+                <iframe class="vision-video" src="kt video.MP4" frameborder="0" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <p class="vision-paragraph">At Krispy Tender, we believe that every bite should be an experience golden, crispy, and bursting with flavor. What started as a dream on February 16, 2025, has now become a home for crunch lovers everywhere.
+                    Here, every tender is more than just food. It is a masterpiece of texture and taste. Crispy on the outside, juicy on the inside, bursting with bold flavors in every bite. It’s the kind of crunch you hear, the kind of taste you feel, the kind of experience that keeps you coming back for more.
+                    But we don’t stop at flavor we believe in food made with heart. Each recipe carries a touch of love, each meal is crafted with care, and every visit should feel like a warm welcome home.
+                    At Krispy Tender, we’re not just serving up tenders. We’re serving up moments. We’re feeding cravings. We’re creating joy-one crispy, golden bite at a time.
+                    This is more than food. This is a feeling. This is crispy, redefined.
+                    Welcome to the home of the ultimate crunch. Welcome to Krispy Tender</p>
+            </div>
+    
+            
+            <div class="restaurant-photos">
+                <img src="resto4.jpeg" alt="4" class="photo">
+                <img src="staff.jpeg" alt="staff" class="photo">
+                <img src="resto5.jpeg" alt="interior" class="photo">
+            </div>
+    
+            
+            <div class="new-branch">
+                <h2>Exciting News!</h2>
+                <p>We're opening a new branch at Centro Mall! Come for the krispy tenders, stay for the cozy vibes. See you soon at the heart of Beirut! 🍗✨</p>
+                <button class="announcement-button"><a href="findMore.html">Find out more</a></button>
+            </div>
+        </section>
+    </main>
+    
+<script>
+    function $(id) {
+          return document.getElementById(id);
+        }
+
+        window.addEventListener("load", function () {
+          window.addEventListener("scroll", function () {
+            var button = $("backToTop");
+            if (window.scrollY > 10) {
+              button.style.display = "block";
+            } else {
+              button.style.display = "none";
+            }
+          });
+        });
+</script>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuBtn.classList.toggle("active");
+
+  // Change icon between ☰ and ✕
+  const icon = menuBtn.querySelector(".menu-icon");
+  icon.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+</script>
+
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-brand">
+                <h2>Krispy Tender</h2>
+                <p>Crafted For Your Taste!🍗🔥</p>
+            </div>
+    
+            
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Saida-HoussamEddine Al Hariri Road </p>
+                <p><i class="fas fa-phone"></i> +961 70-834 814 </p>
+                <a href="mailto: krispytender@gmail.com"><p><i class="fas fa-envelope"></i> support@krispytender.com</p></a>
+            </div>
+    
+            
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.tiktok.com%2F%40krispytender.lb%3F_t%3DZS-8uLWmnCpe1X%26_
+                r%3D1%26fbclid%3DPAZXh0bgNhZW0CMTEAAaYmT4acinmu6XuqZUEby4MfWM-tMjUrpkoEOuawaxxACqXXmf4PizHG17I_aem_jxL5rHQcJJ-
+                rwgzZQLZ9Uw&e=AT3JSwpB7X0b9Bg5IY-EpYdxipoHQIBeYCn-CHnwYfnsuiZ3EcWWNRxA4AvNP3yjxq7gcXC-vszcMhmc60xIR_1Lc2PRV9zRZZq9MQ" target="_blank">
+                <i class="fab fa-tiktok"></i><p>TikTok</p></a>
+                <a href="https://www.instagram.com/krispytender.lb?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                    <i class="fab fa-instagram"></i><p>Instagram</p></a>
+
+            </div>
+            <div class="footer-collab">
+                <h3>Collaborators</h3>
+                <a href="https://www.rimwater.com/" target="_blank"><img src="rim logo copy.png" alt="rim water" height="100" width="100"></a>
+                <a href="https://pepsilebanon.com/" target="_blank"><img src="pepsi logo.png" alt="pepsi" height="100" width="100"></a>
+            </div>
+    
+            <div class="footer-newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    
+        
+        <div class="footer-bottom">
+            <p>© 2025 Krispy Tender | All Rights Reserved | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+    
+<a href="#top" id="backToTop" >↑Top</a>
+</body>
+</html>

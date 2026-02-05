@@ -1,0 +1,675 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krispy Tender-Menu</title>
+    <link rel="icon" href="logo.png" type="images" >
+    <link rel="stylesheet" href="style1.css">
+      <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body id="top">
+  <div id="wrapper">
+    <header>
+   
+       
+    </header>
+    <nav class="navbar">
+     <div class="nav-left">
+      <div class="menu-button" id="menuBtn">
+  <span class="menu-icon">☰</span>
+</div>
+
+      <a href="index.html" class="logo"><img src="k logo.png" alt="Krispy Tender Logo" height="60px" width="60px"></a>
+</div>
+  <div class="nav-right">
+      <div class="search-container">
+  <i class="fas fa-search search-icon" id="searchBtn"></i>
+  <input type="text" class="search-input" placeholder="Search food..." id="searchInput">
+</div>
+
+      <a href="menu.html" class="cart-icon">
+  <i class="fas fa-shopping-cart"></i>
+</a>
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html" target="_blank"><i class="fas fa-home mobile-icon"></i> Home</a></li>
+        <li><a href="menu.html" target="_blank"><i class="fas fa-utensils mobile-icon"></i> Menu</a></li>
+        <li><a href="specials.html" target="_blank"><i class="fas fa-tags mobile-icon"></i> Special Deals</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope mobile-icon"></i>Contact</a></li>
+        <li><a href="signup.html" class="order-btn" target="_blank"><i class="fas fa-user-plus mobile-icon"></i> Sign Up</a></li>
+      </ul>
+
+      
+    </nav>
+    <main>
+
+  <div class="menu-container">
+    <h1 id="menu">Menu</h1>
+
+<div class="category-buttons">
+  <button onclick="scrollToSection('meals')">Meals</button>
+  <button onclick="scrollToSection('kids meals')">Kids Meals</button>
+  <button onclick="scrollToSection('sides')">Sides</button>
+  <button onclick="scrollToSection('dips')">Dips</button>
+  <button onclick="scrollToSection('drinks')">Drinks</button>
+  <button onclick="scrollToSection('fridae')">Fridae</button>
+</div>
+
+    <table class="menu-table">
+      <thead>
+        <tr class="group-title">
+            <td colspan="5">Meals</td>
+          </tr>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Order</th>
+        </tr>
+      </thead>
+      <tbody>
+   
+
+        <tr id="meals">
+          <td><img src="Krispy Tender 1.jpg" alt="Item 1" style="cursor:pointer"
+     onclick="openModal('Krispy Tender 1.png','Kripsy Tender 1')" />
+    </td>
+          <td>2 pcs Nashville Deluxe Tenders, Fries, KT Sauce</td>
+          <td>720,000 LBP</td>
+          <td><input type="number" min="1" value="1" /></td>
+          <td><input type="checkbox" /></td>
+        </tr>
+        <tr>
+          <td><img src="Krispy Tender 3.jpg" alt="Item 2" style="cursor:pointer"
+     onclick="openModal('Krispy Tender 3.png','Kripsy Tender 2')"/></td>
+          <td>1 Burger, 1 Tender, Fries, KT Sauce</td>
+          <td>850,000 LBP</td>
+          <td><input type="number" min="1" value="1" /></td>
+          <td><input type="checkbox" /></td>
+        </tr>
+        <tr>
+            <td><img src="Krispy Tender 2.jpg" alt="Item 3" style="cursor:pointer"
+     onclick="openModal('Krispy Tender 2.png','Kripsy Tender 3')"/></td>
+            <td>2 Burgers, Fries, KT Sauce</td>
+            <td>985,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy Tender 4.jpg" alt="Item 3" style="cursor:pointer"
+     onclick="openModal('Krispy Tender 4.png','Kripsy Tender 4')"/></td>
+            <td>1 Burger, Fries, KT Sauce</td>
+            <td>540,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy Meal 5pcs.jpg" alt="Item 4" style="cursor:pointer"
+     onclick="openModal('Krispy Meal 5pcs.png','Krispy Meal 5pcs')"/></td>
+            <td>5 PCs Krispy, Fries, KT Sauce, Coleslaw</td>
+            <td>950,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy Meal 8pcs.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Krispy Meal 8pcs.png','Krispy Meal 8pcs')"/></td>
+            <td>8 PCs Krispy, Fries, KT Sauce, Coleslaw</td>
+            <td>1,500,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy Delight Wrap.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Krispy Delight Wrap.png','Krispy Delight Wrap')"/></td>
+            <td>Krispy Delight Wrap</td>
+            <td>390,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Royal Deluxe Burger.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Royal Deluxe Burger.png','Royal Deluxe Burger')"/></td>
+            <td>Royal Deluxe Burger</td>
+            <td>500,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Royal Deluxe Meal.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Royal Deluxe Meal.png','Royal Deluxe Meal')"/></td>
+            <td>Royal Deluxe Burger, Fries, Pepsi</td>
+            <td>800,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Royal Deluxe Double-up Burger.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Royal Deluxe Double-up Burger.png','Royal Deluxe Double-up Burger')"/></td>
+            <td>Royal Deluxe Double-up Burger</td>
+            <td>640,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Royal Deluxe Double-Up Meal.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('Royal Deluxe Double-Up Meal.png','Royal Deluxe Double-Up Meal')"/></td>
+            <td>Royal Deluxe Double-up Burger, Fries, Pepsi</td>
+            <td>900,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="friends meal.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('friends meal.png','Friends Meal')"/></td>
+            <td>2 Burges, 4 Krispy Tenders, 1 Fries, 2 Pepsi, 1 KT Sauce, 1 Coleslaw</td>
+            <td>1,550,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="family meal.jpg" alt="Item 5" style="cursor:pointer"
+     onclick="openModal('family meal.png','Family Meal')"/></td>
+            <td>4 Burges, 8 Krispy Tenders, 2 Fries, 4 Pepsi, 2 KT Sauce, 2 Coleslaw</td>
+            <td>3,000,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr class="group-title">
+            <td colspan="5">Kids Meals</td>
+          </tr>
+          <tr id="kids meals">
+            <td><img src="Kids Meal Nuggets.jpg" alt="Item 6" style="cursor:pointer"
+     onclick="openModal('Kids Meal Nuggets.png','Kids Meal Nuggets')"/></td>
+            <td>4 pcs chicken, 1 small fries, 1 juice</td>
+            <td>495,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Kids Meal sandwich.jpg" alt="Item 7" style="cursor:pointer"
+     onclick="openModal('Kids Meal sandwich.png','Kids Meal sandwich')"/></td>
+            <td>1 small burger, 1 small fries, 1 juice</td>
+            <td>495,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr class="group-title1">
+            <td colspan="5">Includes A Toy!</td>
+          </tr>
+          <tr class="group-title">
+            <td colspan="5">Sides</td>
+          </tr>
+          <tr id="sides">
+            <td><img src="French Fries Regular.jpg" alt="Item 8" /></td>
+            <td>Regular french fries</td>
+            <td>270,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="French Fries Cajun.jpg" alt="Item 9" /></td>
+            <td>Cajun french fries</td>
+            <td>270,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="French Fries cheese.jpg" alt="Item 9" /></td>
+            <td>Cheese french fries</td>
+            <td>360,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Tender Loaded Fries.jpg" alt="Item 10" /></td>
+            <td>Tender Loaded Fries</td>
+            <td>495,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Mozzarella sticks 3PCS.jpg" alt="Item 9" /></td>
+            <td>3 Mozarella Sticks</td>
+            <td>360,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy tender sandwich.jpg" alt="Item 9" /></td>
+            <td>Krispy Tender Sandwich</td>
+            <td>325,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy(1PC).jpg" alt="Item 10" /></td>
+            <td>Nashville Krispy</td>
+            <td>225,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Tender (1PC).jpg" alt="Item 10" /></td>
+            <td>Regular Tender</td>
+            <td>150,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Coleslaw.jpg" alt="Item 11" /></td>
+            <td>Coleslaw</td>
+            <td>150,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr class="group-title">
+            <td colspan="5">Dips</td>
+          </tr>
+          <tr id="dips">
+            <td><img src="Honey.jpg" alt="Item 12" /></td>
+            <td>Honey Sauce</td>
+            <td>50,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Krispy Tender Sauce.jpg" alt="Item 13" /></td>
+            <td>Krispy Tender Sauce</td>
+            <td>50,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Cheddar Cheese Sauce.jpg" alt="Item 14" /></td>
+            <td>Cheddar Sauce</td>
+            <td>50,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          
+          <tr class="group-title">
+            <td colspan="5">Beverages</td>
+          </tr>
+          <tr id="drinks">
+            <td><img src="Pepsi Can.jpg" alt="Item 16" /></td>
+            <td>Pepsi Can</td>
+            <td>100,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Diet pepsi Can.jpg" alt="Item 17" /></td>
+            <td>Diet Pepsi Can</td>
+            <td>100,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="7up can.jpg" alt="Item 17" /></td>
+            <td>7up Can</td>
+            <td>100,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Diet 7up Can.jpg" alt="Item 18" /></td>
+            <td>Diet 7up Can</td>
+            <td>100,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Mirenda Can.jpg" alt="Item 18" /></td>
+            <td>Mirinda Can</td>
+            <td>100,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Ice Tea Can.jpg" alt="Item 19" /></td>
+            <td>Iced Tea</td>
+            <td>150,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Candia Juice.jpg" alt="Item 20" /></td>
+            <td>Small Juice</td>
+            <td>50,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Small Water.jpg" alt="Item 21" /></td>
+            <td>Water</td>
+            <td>30,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr class="group-title">
+            <td colspan="5">Fridae Ice Cream</td>
+          </tr>
+          <tr id="fridae">
+            <td><img src="Ice Cream oreo.jpg" alt="Item 22" /></td>
+            <td>Oreo Fridae</td>
+            <td>120,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Ice Cream Chocolate.jpg" alt="Item 23" /></td>
+            <td>Chocolate Fridae</td>
+            <td>120,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td><img src="Ice Cream Strawberry.jpg" alt="Item 24" /></td>
+            <td>Strawberry Fridae</td>
+            <td>120,000 LBP</td>
+            <td><input type="number" min="1" value="1" /></td>
+            <td><input type="checkbox" /></td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+ 
+<div class="mt-8 p-4 border-t-2 border-red-600">
+  <h2 class="text-xl font-semibold text-red-700 mb-4">🧾Additional Notes</h2>
+  <div class="space-y-4">
+  <input id="note1" type="text" class="note-box" placeholder="Delivery instructions..." />
+  <input id="note2" type="text" class="note-box" placeholder="Allergies or dietary needs..." />
+  <input id="note3" type="text" class="note-box" placeholder="Other preferences..." />
+  </div>
+</div>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <button class="checkout-btn" onclick="handleCheckout()">Checkout</button>
+  </div>
+  
+ 
+
+<div id="floating-cart" class="cart-summary" style="display: none;">
+  <button id="close-cart-btn" onclick="closeCart()">❌</button>
+  <h2>🛒 Cart Summary</h2>
+  <ul id="cart-items"></ul>
+  <p id="total">Total: 0 LBP</p>
+    <button  onclick="checkout()">Place Order</button>
+  </div>
+</div>
+
+
+
+
+  <!-- Modal Structure -->
+<div id="imageModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modalImage">
+  <div id="modalCaption"></div>
+</div>
+
+
+<script>
+<!-- Modal Script -->
+function openModal(imgSrc, description) {
+  const modal = $("imageModal");
+  const modalImg = $("modalImage");
+  const captionText = $("modalCaption");
+
+  modal.style.display = "block";
+  modalImg.src = imgSrc;
+  captionText.innerText = description;
+}
+
+function closeModal() {
+  $("imageModal").style.display = "none";
+}
+
+
+
+  // Shortcut function for document.getElementById
+  function $(id) {
+    return document.getElementById(id);
+  }
+
+  function handleCheckout() {
+    var rows = document.querySelectorAll("table.menu-table tbody tr");
+    var cartItemsContainer = $("cart-items");
+    var totalDisplay = $("total");
+    var cartBox = $("floating-cart");
+
+    cartItemsContainer.innerHTML = "";
+    var total = 0;
+    var hasItems = false;
+
+    for (var i = 0; i < rows.length; i++) {
+      var row = rows[i];
+      var checkbox = row.querySelector("input[type='checkbox']");
+      var quantityInput = row.querySelector("input[type='number']");
+      var img = row.querySelector("img");
+      var itemName = row.cells[1] ? row.cells[1].textContent.trim() : "";
+      var priceText = row.cells[2] ? row.cells[2].textContent.trim() : "";
+
+      if (checkbox && checkbox.checked && quantityInput && itemName && priceText) {
+        var quantity = parseInt(quantityInput.value);
+        var numericPrice = parseInt(priceText.replace(/[^0-9]/g, ""));
+        var itemTotal = numericPrice * quantity;
+
+        var listItem = document.createElement("li");
+        if (img) {
+          var clonedImg = img.cloneNode();
+          clonedImg.alt = itemName;
+          listItem.appendChild(clonedImg);
+        }
+
+        var text = document.createTextNode(itemName + " × " + quantity + " = " + itemTotal.toLocaleString() + " LBP");
+        listItem.appendChild(text);
+        cartItemsContainer.appendChild(listItem);
+
+        total += itemTotal;
+        hasItems = true;
+      }
+    }
+
+    var note1 = $("note1") ? $("note1").value.trim() : "";
+    var note2 = $("note2") ? $("note2").value.trim() : "";
+    var note3 = $("note3") ? $("note3").value.trim() : "";
+
+    if (note1 || note2 || note3) {
+      var notesHeader = document.createElement("h3");
+      notesHeader.textContent = "Customer Notes:";
+      notesHeader.style.marginTop = "20px";
+      notesHeader.style.color = "#D32F2F";
+      notesHeader.style.fontWeight = "bold";
+      cartItemsContainer.appendChild(notesHeader);
+
+      var notesList = document.createElement("ul");
+      notesList.style.listStyle = "disc";
+      notesList.style.paddingLeft = "20px";
+      notesList.style.color = "#333";
+
+      if (note1) {
+        var li1 = document.createElement("li");
+        li1.textContent = note1;
+        notesList.appendChild(li1);
+      }
+      if (note2) {
+        var li2 = document.createElement("li");
+        li2.textContent = note2;
+        notesList.appendChild(li2);
+      }
+      if (note3) {
+        var li3 = document.createElement("li");
+        li3.textContent = note3;
+        notesList.appendChild(li3);
+      }
+
+      cartItemsContainer.appendChild(notesList);
+    }
+
+    if (hasItems) {
+      totalDisplay.textContent = "Total: " + total.toLocaleString() + " LBP";
+      cartBox.style.display = "block";
+    } else {
+      cartBox.style.display = "none";
+    }
+  }
+
+  function closeCart() {
+    $("floating-cart").style.display = "none";
+  }
+
+  function checkout() {
+    $("floating-cart").style.display = "none";
+    displayOrderPlacedMessage();
+
+    var checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    for (var i = 0; i < checkboxes.length; i++) {
+      checkboxes[i].checked = false;
+    }
+
+    $("note1").value = "";
+    $("note2").value = "";
+    $("note3").value = "";
+  }
+
+  function displayOrderPlacedMessage() {
+    var messageContainer = document.createElement('div');
+    messageContainer.id = 'order-placed-message';
+    messageContainer.innerHTML = "<h2>Order Placed! Thank you for your purchase.</h2>";
+
+    messageContainer.style.position = "fixed";
+    messageContainer.style.top = "50%";
+    messageContainer.style.left = "50%";
+    messageContainer.style.transform = "translate(-50%, -50%)";
+    messageContainer.style.backgroundColor = "#D32F2F";
+    messageContainer.style.color = "#FFFFFF";
+    messageContainer.style.padding = "20px 40px";
+    messageContainer.style.borderRadius = "12px";
+    messageContainer.style.fontSize = "20px";
+    messageContainer.style.textAlign = "center";
+    messageContainer.style.boxShadow = "0 8px 16px rgba(0, 0, 0, 0.4)";
+    messageContainer.style.zIndex = "1001";
+    messageContainer.style.border = "3px solid #000000";
+    messageContainer.style.boxShadow = "0 6px 12px rgba(0, 0, 0, 0.4), inset 0 0 10px rgba(255, 255, 255, 0.2)";
+    messageContainer.style.animation = "fadeIn 0.5s ease-out";
+
+    document.body.appendChild(messageContainer);
+
+    setTimeout(function () {
+      messageContainer.remove();
+    }, 2000);
+  }
+
+  var styleSheet = document.createElement("style");
+  styleSheet.innerText = `
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translate(-50%, -45%);
+      }
+      to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+      }
+    }
+  `;
+  document.head.appendChild(styleSheet);
+
+  function scrollToSection(id) {
+    var element = $(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+</script>
+
+<script>
+  function $(id) {
+          return document.getElementById(id);
+        }
+
+        window.addEventListener("load", function () {
+          window.addEventListener("scroll", function () {
+            var button = $("backToTop");
+            if (window.scrollY > 10) {
+              button.style.display = "block";
+            } else {
+              button.style.display = "none";
+            }
+          });
+        });
+</script>
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuBtn.classList.toggle("active");
+
+  // Change icon between ☰ and ✕
+  const icon = menuBtn.querySelector(".menu-icon");
+  icon.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+});
+</script>
+
+
+
+    </main>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-brand">
+                <h2>Krispy Tender</h2>
+                <p>Crafted For Your Taste!🍗🔥</p>
+            </div>
+    
+            
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Saida-HoussamEddine Al Hariri Road </p>
+                <p><i class="fas fa-phone"></i> +961 70-834 814 </p>
+                <a href="mailto: krispytender@gmail.com"><p><i class="fas fa-envelope"></i> support@krispytender.com</p></a>
+            </div>
+    
+            
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <a href="https://l.instagram.com/?u=https%3A%2F%2Fwww.tiktok.com%2F%40krispytender.lb%3F_t%3DZS-8uLWmnCpe1X%26_
+                r%3D1%26fbclid%3DPAZXh0bgNhZW0CMTEAAaYmT4acinmu6XuqZUEby4MfWM-tMjUrpkoEOuawaxxACqXXmf4PizHG17I_aem_jxL5rHQcJJ-
+                rwgzZQLZ9Uw&e=AT3JSwpB7X0b9Bg5IY-EpYdxipoHQIBeYCn-CHnwYfnsuiZ3EcWWNRxA4AvNP3yjxq7gcXC-vszcMhmc60xIR_1Lc2PRV9zRZZq9MQ" target="_blank">
+                <i class="fab fa-tiktok"></i><p>TikTok</p></a>
+                <a href="https://www.instagram.com/krispytender.lb?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+                    <i class="fab fa-instagram"></i><p>Instagram</p></a>
+
+            </div>
+            <div class="footer-collab">
+                <h3>Collaborators</h3>
+                <a href="https://www.rimwater.com/" target="_blank"><img src="rim logo copy.png" alt="rim water" height="100" width="100"></a>
+                <a href="https://pepsilebanon.com/" target="_blank"><img src="pepsi logo.png" alt="pepsi" height="100" width="100"></a>
+            </div>
+    
+            <div class="footer-newsletter">
+                <h3>Subscribe to Our Newsletter</h3>
+                <form>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    
+        
+        <div class="footer-bottom">
+            <p>© 2025 Krispy Tender | All Rights Reserved | <a href="privacy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+    
+<a href="#top" id="backToTop" >↑Top</a>
+</body>
+</html>
